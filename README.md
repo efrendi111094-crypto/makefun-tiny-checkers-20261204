@@ -1,4 +1,4 @@
-# Tiny Checkers Engine v3 — bitboard alpha-beta, ~65k nps, tuned eval, 1,3xx Elo practice
+# Tiny Checkers Engine v3 — bitboard alpha-beta, ~65k nps, tuned eval, 1,279 Elo practice (trial-2)
 
 [![make.fun · tiny-checkers-01-run-20261201](https://make.fun/badge/tiny-checkers-01-run-20261201.svg)](https://make.fun/bounty/tiny-checkers-01-run-20261201?utm_source=github&utm_medium=readme&utm_campaign=tiny-checkers-01-run-20261201)
 [![rank](https://make.fun/badge/tiny-checkers-01-run-20261201/efrendi111094-crypto/makefun-tiny-checkers-20261204/rank.svg)](https://make.fun/bounty/tiny-checkers-01-run-20261201/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=tiny-checkers-01-run-20261201)
@@ -25,9 +25,11 @@ bonus, trade bonus, advancement scale) was A/B-tested in local self-play
 (100 games per comparison at a fixed 3,000-node budget, colours alternating
 over seeded openings) before being baked in.
 
-**Practice (local, trial-0, packed `main.py`):** TBD Elo (W/D/L), replay
-matched byte for byte, TBD s of the 360 s clock. v2 scored 1,202 Elo and v1
-1,186 Elo on the same instance.
+**Practice (local, packed `main.py`):** trial-0: 1,190 Elo (2W/17D/5L) and
+1,240 Elo (4W/15D/5L) on two fresh house seeds; trial-2: 1,279 Elo
+(4W/17D/3L), replayed with the same house seed the state came out byte for
+byte identical. Trial clock: ~274–302 s of the 360 s, longest single move
+0.56 s (limit 10 s). v2 scored 1,202 Elo and v1 1,186 Elo on trial-0.
 
 ## Run it
 
